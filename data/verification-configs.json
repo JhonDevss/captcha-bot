@@ -1,0 +1,11 @@
+{
+  "999657684481617971": {
+    "guildId": "999657684481617971",
+    "verifyType": "captcha",
+    "verifyRoleId": "999657684481617973",
+    "panelChannelId": "999657684523565162",
+    "panelMessage": "teste, mas se verifica aí",
+    "panelColor": "#5865F2",
+    "logChannelId": "999657685882503169"
+  }
+}
